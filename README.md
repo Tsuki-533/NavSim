@@ -14,10 +14,9 @@ NavSim/
 ├── appendix_code.py          # ★ 主仿真代码（推荐）— 完整可运行，适用于论文附录
 ├── appendix_core.py          # 核心算法片段（仅展示创新点，不可独立运行）
 ├── embodied_simulation.py    # 完整版本（含REINFORCE、动画等扩展功能）
-├── dqn_curve_figure.py       # 生成DQN训练收敛曲线图（论文图2）
 ├── output/
 │   ├── navigation_result.png           # 图1：导航轨迹图
-│   └── dqn_training_curve_paper.png    # 图2：DQN训练收敛曲线
+│   └── dqn_training_curve_paper.png    # 图2：DQN训练收敛曲线（原始数据生成）
 └── README.md
 ```
 
@@ -38,7 +37,8 @@ python appendix_code.py
 | `appendix_code.py` | **主仿真** — DQN训练 + A*+APF+DQN三种方法对比 + 轨迹可视化 | ✅ |
 | `appendix_core.py` | 论文附录的核心代码片段（A*+DQN控制器 + Double DQN训练） | ❌ |
 | `embodied_simulation.py` | 完整版 — 含REINFORCE策略梯度、Matplotlib动画等扩展功能 | ✅ |
-| `dqn_curve_figure.py` | 生成训练收敛曲线的独立脚本 | ✅ |
+
+> 图2（DQN训练收敛曲线）由实际DQN训练数据生成，对应 `output/dqn_training_curve_paper.png`。
 
 ## 仿真环境
 
